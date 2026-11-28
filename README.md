@@ -16,3 +16,6 @@
 
 ## PLEASE READ
 This mod can be used in any public or private modpack. No credit to the creator is required.
+
+## Modrinth Page
+https://modrinth.com/mod/create_additional_recipes
